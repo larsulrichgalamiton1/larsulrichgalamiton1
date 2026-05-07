@@ -20,4 +20,4 @@ Programming: Java <br>Databases: IBM DB2 Cloud <br>Tools: Visual Studio Code, Ec
 
 ## Let's Connect
 * **Email:** ghalamitonlhars@gmail.com
-* **Telegram:** @zyreeec
+* **Telegram:** t.me/zyreeec
